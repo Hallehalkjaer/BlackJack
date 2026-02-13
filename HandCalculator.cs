@@ -4,13 +4,9 @@ using System.Text;
 
 namespace BlackJack
 {
-    public class HandCalculator
+    public static class HandCalculator
     {
-        private List<Card> handToCalculate;
-        public HandCalculator(List<Card> hand)
-        {
-                handToCalculate = hand;
-        }
+        
         
         public static int CalculateHandValue(List<Card> hand)
         {
@@ -18,7 +14,7 @@ namespace BlackJack
             List<bool> hasAce = new List<bool>();
             foreach (var card in hand)
             {
-                int cardIndex = hand.IndexOf(card);
+                int cardIndex = CardDeck.Instance.cardNumbers.IndexOf(card.Value);
                 if (card.Value == "A")
                 {
                     hasAce.Add(true);

@@ -54,7 +54,7 @@ namespace BlackJack
         {
             foreach (Card card in readyDeck)
             {
-                Console.Write(card.Value); Console.WriteLine(card.Suit);
+                card.ToString();
             }
         }
         private void CreateCards(List<Card> cards)

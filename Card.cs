@@ -35,6 +35,11 @@ namespace BlackJack
 			this.cardValue = cardValue;
 		}
 
+		public override string ToString()
+		{
+			return Value + " of " + Suit;
+        }
 
-	}
+
+    }
 }

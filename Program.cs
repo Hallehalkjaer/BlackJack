@@ -7,6 +7,8 @@ class Program
         Console.WriteLine("Hello, World!");
         CardDeck deck = new CardDeck();
         deck.PrintDeck();
+        GameTracker tracker = new GameTracker();
+
 
     }
 }
